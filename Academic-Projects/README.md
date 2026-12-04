@@ -13,15 +13,10 @@ Non-isothermal Plug Flow Reactor (PFR) modeling using MATLAB. Analysis of reacti
 
 **Tools:** MATLAB, ODE45.
 
-### 2. Binary Distillation Column Design
-Modeling and design of a distillation column for separating a water–acetic acid mixture. Calculation of vapor-liquid equilibrium and theoretical separation stages using the McCabe-Thiele method.
-
-**Tools:** MATLAB, VLE, thermodynamic modeling.
-
-### 3. Distillation Column Parametric Optimization
+### 2. Distillation Column Parametric Optimization
 Parametric analysis of a binary distillation column to investigate how reflux ratio, feed thermal condition, distillate purity and operating pressure affect the number of theoretical stages.
 
-**Tools:** MATLAB, numerical methods, process optimization.
+**Tools:** MATLAB, numerical methods, process optimization, VLE, thermodynamic modeling.
 
 ## Main Areas
 - Chemical reactor engineering.

@@ -75,3 +75,8 @@ These results allow comparisons between operating conditions and help identify f
 The simulations use selected thermodynamic parameters and design assumptions. The results are dependent on the accuracy of these parameters and the selected operating conditions.
 
 The analysis focuses on theoretical separation stages and does not include a complete mechanical design of the distillation column.
+
+## Results
+
+### McCabe-Thiele diagram
+![McCabe-Thiele](McCabeThiele_Agua_ac.png)

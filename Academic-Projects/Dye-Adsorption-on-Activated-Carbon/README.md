@@ -14,3 +14,13 @@ Developed a MATLAB-based analysis of dye adsorption using activated carbon, inve
 ### Technologies & Methods
 
 MATLAB · Experimental Data Analysis · Linear Regression · Langmuir Isotherm · Freundlich Isotherm · Adsorption Processes · Data Visualization
+## Results
+
+### Concentration vs time at different activated carbon amounts and temperatures
+![Concentration vs time](images/Conc_vs_t_Abs.png)
+
+### Conversion vs time at different carbon amounts at 22.4ºC
+![Conversion vs time](images/Conv_vs_t_22_Abs.png)
+
+### Langmuir and Fraudlich isotermal at 35ºC
+![Langmuir](images/Isot_Langmuir_Freundlich_Abs.png)

@@ -79,4 +79,4 @@ The analysis focuses on theoretical separation stages and does not include a com
 ## Results
 
 ### McCabe-Thiele diagram
-![McCabe-Thiele](McCabeThiele_Agua_ac.png)
+![McCabe-Thiele](images/McCabeThiele_Agua_ac.png)

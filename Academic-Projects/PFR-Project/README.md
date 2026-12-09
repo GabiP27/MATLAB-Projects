@@ -23,3 +23,11 @@ Mathematical modeling and simulation of a non-isothermal Plug Flow Reactor (PFR)
 
 ## Additional Notes
 Some model parameters and input values are preliminary assumptions and have not yet been definitively established. The results should therefore be considered preliminary and subject to further validation and refinement.
+
+## Results
+
+### X vs L and T vs L
+![Reactor profiles: X vs L and T vs L](images/L_X__L_T.png)
+
+### X vs V and T vs V
+![Reactor profiles: X vs V and T vs V](images/V_X__V_T.png)

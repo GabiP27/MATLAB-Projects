@@ -9,3 +9,11 @@ Developed a MATLAB-based application to automatically organize vinyl records acc
 - **Visualization:** Generated colour palettes and visual representations of the optimized vinyl arrangement.
 
 **Technologies:** MATLAB, Image Processing, K-means Clustering, CIELAB, Combinatorial Optimization.
+
+## Results
+
+### Distance matrix
+![Distance matrix](images/Matriz_distancias.png)
+
+### Optimised vinyl order
+![Optimised vinyl order](images/Orden_optimizado_de_vinilos.png)

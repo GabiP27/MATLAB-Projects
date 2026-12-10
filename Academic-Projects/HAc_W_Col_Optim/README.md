@@ -80,3 +80,16 @@ The analysis focuses on theoretical separation stages and does not include a com
 
 ### McCabe-Thiele diagram
 ![McCabe-Thiele](images/McCabeThiele_Agua_ac.png)
+
+### Stages vs P for optimisation diagram
+![Stages vs P](images/Optim_etapas_P.png)
+
+### Stages vs purity for optimisation diagram
+![Stages vs purity](images/Optim_etapas_pureza.png)
+
+### Stages vs q for optimisation diagram
+![Stages vs q](images/Optim_etapas_q.png)
+
+### Stages vs r for optimisation diagram
+![Stages vs r](images/Optim_etapas_r.png)
+

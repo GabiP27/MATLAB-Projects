@@ -16,4 +16,4 @@ Developed a MATLAB-based application to automatically organize vinyl records acc
 ![Distance matrix](images/Matriz_distancias.png)
 
 ### Optimised vinyl order
-![Optimised vinyl order](images/Orden_optimizado_de_vinilos.png)
+![Optimised vinyl order](images/Vinilos_optim_estanteria.jpg)

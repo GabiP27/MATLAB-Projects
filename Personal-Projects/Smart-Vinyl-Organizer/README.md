@@ -35,7 +35,7 @@ This project combines image processing, color science and optimization technique
 ## Results
 
 ### Distance matrix
-![Distance matrix](images/Matriz_distancias.png)
+![Distance matrix](images/Matriz_dist_optimizada.png)
 
-### Optimised vinyl order
-![Optimised vinyl order](images/Vinilos_optim_estanteria.jpg)
+### App interface
+![App interface](images/App_Interface_wresults_vinyls.png)
